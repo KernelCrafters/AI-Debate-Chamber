@@ -43,7 +43,7 @@ export default function DebateCard({
         );
     }
 
-    // Common glass panel classes + specific side classes
+    // Common glass panel classes  specific side classes
     const panelClasses = `glass-panel backdrop-blur-xl border flex flex-col relative overflow-hidden group transition-all duration-500 hover:-translate-y-1 hover:shadow-2xl hover:shadow-${isPro ? 'green' : isCon ? 'pink' : 'purple'}-500/20 animate-float ${bgClass}`;
 
     return (
